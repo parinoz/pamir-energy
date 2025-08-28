@@ -226,7 +226,7 @@
             <span class="absolute top-0 left-0 w-full h-full mt-1 ml-1 bg-green-500 rounded-lg"></span>
             <div class="relative h-full p-5 bg-white border-2 border-green-500 rounded-lg">
               <div class="flex items-center -mt-1">
-                <h3 class="my-2 ml-3 text-lg font-bold text-gray-800">Our Partners</h3>
+                <h3 class="my-2 ml-3 text-lg font-bold text-gray-800">Our Partners:</h3>
               </div>
               <p class="mt-3 mb-1 text-xs font-medium text-green-500 uppercase">------------</p>
               <p class="mb-2 text-gray-600">Our success is made possible through strong partnerships with the Government of Tajikistan, Aga Khan Fund for Economic Development (AKFED), International Finance Corporation (IFC), World Bank, SECO (Switzerland), and other international donors.
